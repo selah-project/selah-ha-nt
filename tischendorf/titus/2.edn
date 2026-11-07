@@ -1,0 +1,216 @@
+{:lang :ha,
+ :book :titus,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (morphgnt word-per-line 1.4) — one gloss per token",
+ :model "glm-5.3",
+ :verses
+ {1
+  [["Σὺ" "kai"]
+   ["δὲ" "amma"]
+   ["λάλει" "faɗi"]
+   ["ἃ" "abin da"]
+   ["πρέπει" "ya dace"]
+   ["τῇ" "[art.]"]
+   ["ὑγιαινούσῃ" "lafiya"]
+   ["διδασκαλίᾳ." "koyarwa"]],
+  2
+  [["πρεσβύτας" "tattakai"]
+   ["νηφαλίους" "masu hankali"]
+   ["εἶναι," "su zama"]
+   ["σεμνούς," "masu daraja"]
+   ["σώφρονας," "masu kishin kai"]
+   ["ὑγιαίνοντας" "lafiya"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "bangaskiya"]
+   ["τῇ" "[art.]"]
+   ["ἀγάπῃ," "ƙauna"]
+   ["τῇ" "[art.]"]
+   ["ὑπομονῇ." "haƙuri"]],
+  3
+  [["πρεσβύτιδας" "tattakai mata"]
+   ["ὡσαύτως" "haka ma"]
+   ["ἐν" "a cikin"]
+   ["καταστήματι" "halayya"]
+   ["ἱεροπρεπεῖς," "masu girmama"]
+   ["μὴ" "kada"]
+   ["διαβόλους" "masu ɓata suna"]
+   ["μὴ" "kada"]
+   ["οἴνῳ" "giya"]
+   ["πολλῷ" "yawa"]
+   ["δεδουλωμένας," "bayi"]
+   ["καλοδιδασκάλους," "malaman kyau"]],
+  4
+  [["ἵνα" "domin"]
+   ["σωφρονίζωσιν" "su horar da"]
+   ["τὰς" "[art.]"]
+   ["νέας" "samari mata"]
+   ["φιλάνδρους" "masu ƙaunar mazansu"]
+   ["εἶναι," "su zama"]
+   ["φιλοτέκνους," "masu ƙaunar ya'yansu"]],
+  5
+  [["σώφρονας," "masu kishin kai"]
+   ["ἁγνάς," "masu tsarki"]
+   ["οἰκουργούς" "masu zama gida"]
+   ["ἀγαθάς," "masu kyau"]
+   ["ὑποτασσομένας" "mai biyayya"]
+   ["τοῖς" "[art.]"]
+   ["ἰδίοις" "nasu"]
+   ["ἀνδράσιν," "maza"]
+   ["ἵνα" "domin"]
+   ["μὴ" "kada"]
+   ["ὁ" "[art.]"]
+   ["λόγος" "kalma"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Allah"]
+   ["βλασφημῆται." "a zagi"]],
+  6
+  [["Τοὺς" "[art.]"]
+   ["νεωτέρους" "samari"]
+   ["ὡσαύτως" "haka ma"]
+   ["παρακάλει" "ka ƙarfafa"]
+   ["σωφρονεῖν" "su kasance masu hankali"]],
+  7
+  [["περὶ" "game da"]
+   ["πάντα," "duka"]
+   ["σεαυτὸν" "kanka"]
+   ["παρεχόμενος" "ka nuna"]
+   ["τύπον" "misali"]
+   ["καλῶν" "kyawawan"]
+   ["ἔργων," "ayyuka"]
+   ["ἐν" "a cikin"]
+   ["τῇ" "[art.]"]
+   ["διδασκαλίᾳ" "koyarwa"]
+   ["ἀφθορίαν," "tsarki"]
+   ["σεμνότητα," "mutunci"]],
+  8
+  [["λόγον" "kalma"]
+   ["ὑγιῆ" "lafiya"]
+   ["ἀκατάγνωστον," "marar zargi"]
+   ["ἵνα" "domin"]
+   ["ὁ" "[art.]"]
+   ["ἐξ" "daga"]
+   ["ἐναντίας" "mai adawa"]
+   ["ἐντραπῇ" "ya ji kunya"]
+   ["μηδὲν" "babu komai"]
+   ["ἔχων" "yana da"]
+   ["λέγειν" "ya faɗi"]
+   ["περὶ" "game da"]
+   ["ἡμῶν" "mu"]
+   ["φαῦλον." "mugun"]],
+  9
+  [["Δούλους" "bayi"]
+   ["ἰδίοις" "nasu"]
+   ["δεσπόταις" "ugabanni"]
+   ["ὑποτάσσεσθαι" "su bi"]
+   ["ἐν" "a cikin"]
+   ["πᾶσιν," "duka"]
+   ["εὐαρέστους" "mai daɗi"]
+   ["εἶναι," "su zama"]
+   ["μὴ" "kada"]
+   ["ἀντιλέγοντας," "suna tsayayya"]],
+  10
+  [["μὴ" "kada"]
+   ["νοσφιζομένους," "suna yaudara"]
+   ["ἀλλὰ" "amma"]
+   ["πᾶσαν" "duka"]
+   ["πίστιν" "bangaskiya"]
+   ["ἐνδεικνυμένους" "suna nuna"]
+   ["ἀγαθήν," "kyau"]
+   ["ἵνα" "domin"]
+   ["τὴν" "[art.]"]
+   ["διδασκαλίαν" "koyarwa"]
+   ["τὴν" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["σωτῆρος" "Ceto"]
+   ["ἡμῶν" "mu"]
+   ["θεοῦ" "Allah"]
+   ["κοσμῶσιν" "su ƙawata"]
+   ["ἐν" "a cikin"]
+   ["πᾶσιν." "duka"]],
+  11
+  [["Ἐπεφάνη" "ta bayyana"]
+   ["γὰρ" "domin"]
+   ["ἡ" "[art.]"]
+   ["χάρις" "alheri"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Allah"]
+   ["σωτήριος" "ceanar ceto"]
+   ["πᾶσιν" "duka"]
+   ["ἀνθρώποις," "mutane"]],
+  12
+  [["παιδεύουσα" "tana horar da"]
+   ["ἡμᾶς" "mu"]
+   ["ἵνα" "domin"]
+   ["ἀρνησάμενοι" "mun ƙi"]
+   ["τὴν" "[art.]"]
+   ["ἀσέβειαν" "rashin addini"]
+   ["καὶ" "kuma"]
+   ["τὰς" "[art.]"]
+   ["κοσμικὰς" "duniya"]
+   ["ἐπιθυμίας" "sha'awa"]
+   ["σωφρόνως" "da hankali"]
+   ["καὶ" "kuma"]
+   ["δικαίως" "da adalci"]
+   ["καὶ" "kuma"]
+   ["εὐσεβῶς" "da godiya"]
+   ["ζήσωμεν" "mu rayu"]
+   ["ἐν" "a cikin"]
+   ["τῷ" "[art.]"]
+   ["νῦν" "yanzu"]
+   ["αἰῶνι," "zamani"]],
+  13
+  [["προσδεχόμενοι" "sunã jira"]
+   ["τὴν" "[art.]"]
+   ["μακαρίαν" "mãƙarbu"]
+   ["ἐλπίδα" "bege"]
+   ["καὶ" "kuma"]
+   ["ἐπιφάνειαν" "bayyanuwa"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "ɗaukaka"]
+   ["τοῦ" "[art.]"]
+   ["μεγάλου" "babba"]
+   ["θεοῦ" "Allah"]
+   ["καὶ" "kuma"]
+   ["σωτῆρος" "Mai ceto"]
+   ["ἡμῶν" "mu"]
+   ["Χριστοῦ" "Almasihu"]
+   ["Ἰησοῦ," "Yesu"]],
+  14
+  [["ὃς" "wanda"]
+   ["ἔδωκεν" "ya ba"]
+   ["ἑαυτὸν" "kai sa"]
+   ["ὑπὲρ" "domin"]
+   ["ἡμῶν" "mu"]
+   ["ἵνα" "dõmin"]
+   ["λυτρώσηται" "ya sayar da 'yanci"]
+   ["ἡμᾶς" "mu"]
+   ["ἀπὸ" "daga"]
+   ["πάσης" "duk"]
+   ["ἀνομίας" "rashin ɗoki"]
+   ["καὶ" "kuma"]
+   ["καθαρίσῃ" "ya tsarkake"]
+   ["ἑαυτῷ" "gare shi"]
+   ["λαὸν" "jama'a"]
+   ["περιούσιον," "na musamman"]
+   ["ζηλωτὴν" "mai himma"]
+   ["καλῶν" "na kyau"]
+   ["ἔργων." "aikuka"]],
+  15
+  [["Ταῦτα" "waɗannan"]
+   ["λάλει" "ka faɗa"]
+   ["καὶ" "kuma"]
+   ["παρακάλει" "ka ƙarfafa"]
+   ["καὶ" "kuma"]
+   ["ἔλεγχε" "ka yi wa"]
+   ["μετὰ" "da"]
+   ["πάσης" "duk"]
+   ["ἐπιταγῆς·" "hukunci"]
+   ["μηδείς" "kada wanda"]
+   ["σου" "ka"]
+   ["περιφρονείτω." "ya wulakanta"]]},
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[art.]",
+   :folded 22}]}

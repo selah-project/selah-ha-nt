@@ -1,0 +1,213 @@
+{:lang :ha,
+ :book :1-timothy,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (morphgnt word-per-line 1.4) — one gloss per token",
+ :model "glm-5.3",
+ :verses
+ {1
+  [["Παρακαλῶ" "ina roƙo"]
+   ["οὖν" "saboda haka"]
+   ["πρῶτον" "da farko"]
+   ["πάντων" "duka"]
+   ["ποιεῖσθαι" "a yi"]
+   ["δεήσεις," "roƙo-roƙo"]
+   ["προσευχάς," "salla"]
+   ["ἐντεύξεις," "ceto-gaisuwa"]
+   ["εὐχαριστίας," "gode-gode"]
+   ["ὑπὲρ" "don"]
+   ["πάντων" "duka"]
+   ["ἀνθρώπων," "mutane"]],
+  2
+  [["ὑπὲρ" "don"]
+   ["βασιλέων" "sarakuna"]
+   ["καὶ" "da"]
+   ["πάντων" "duka"]
+   ["τῶν" "[art.]"]
+   ["ἐν" "a"]
+   ["ὑπεροχῇ" "ikonsu"]
+   ["ὄντων," "suke"]
+   ["ἵνα" "domin"]
+   ["ἤρεμον" "natsuwa"]
+   ["καὶ" "da"]
+   ["ἡσύχιον" "kwanciyar hankali"]
+   ["βίον" "rai"]
+   ["διάγωμεν" "mu rayu"]
+   ["ἐν" "a"]
+   ["πάσῃ" "duka"]
+   ["εὐσεβείᾳ" "ibada"]
+   ["καὶ" "da"]
+   ["σεμνότητι." "mutunci"]],
+  3
+  [["τοῦτο" "wannan"]
+   ["καλὸν" "mai kyau"]
+   ["καὶ" "kuma"]
+   ["ἀπόδεκτον" "mai karɓa"]
+   ["ἐνώπιον" "a gaban"]
+   ["τοῦ" "[art.]"]
+   ["σωτῆρος" "Mai ceto"]
+   ["ἡμῶν" "mu"]
+   ["θεοῦ," "Allah"]],
+  4
+  [["ὃς" "wanda"]
+   ["πάντας" "duka"]
+   ["ἀνθρώπους" "mutane"]
+   ["θέλει" "yana so"]
+   ["σωθῆναι" "a cece"]
+   ["καὶ" "kuma"]
+   ["εἰς" "zuwa"]
+   ["ἐπίγνωσιν" "cikakken sanin"]
+   ["ἀληθείας" "gaskiya"]
+   ["ἐλθεῖν." "su iso"]],
+  5
+  [["εἷς" "Ɗaya"]
+   ["γὰρ" "gama"]
+   ["θεός," "Allah"]
+   ["εἷς" "ɗaya"]
+   ["καὶ" "kuma"]
+   ["μεσίτης" "matsakaci"]
+   ["θεοῦ" "Allah"]
+   ["καὶ" "da"]
+   ["ἀνθρώπων," "mutane"]
+   ["ἄνθρωπος" "mutum"]
+   ["Χριστὸς" "Almasihu"]
+   ["Ἰησοῦς," "Isa"]],
+  6
+  [["ὁ" "[art.]"]
+   ["δοὺς" "wanda ya ba"]
+   ["ἑαυτὸν" "kansa"]
+   ["ἀντίλυτρον" "fansa"]
+   ["ὑπὲρ" "don"]
+   ["πάντων," "duka"]
+   ["τὸ" "[art.]"]
+   ["μαρτύριον" "shaida"]
+   ["καιροῖς" "lokuta"]
+   ["ἰδίοις·" "nasa"]],
+  7
+  [["εἰς" "zuwa"]
+   ["ὃ" "wanda"]
+   ["ἐτέθην" "na nan"]
+   ["ἐγὼ" "ni"]
+   ["κῆρυξ" "ma'aji"]
+   ["καὶ" "kuma"]
+   ["ἀπόστολος" "manzo"]
+   ["ἀλήθειαν" "gaskiya"]
+   ["λέγω," "ina faɗa"]
+   ["οὐ" "ba"]
+   ["ψεύδομαι" "ina ƙarya"]
+   ["διδάσκαλος" "malami"]
+   ["ἐθνῶν" "al'ummai"]
+   ["ἐν" "a"]
+   ["πίστει" "imani"]
+   ["καὶ" "da"]
+   ["ἀληθείᾳ." "gaskiya"]],
+  8
+  [["Βούλομαι" "Ina so"]
+   ["οὖν" "saboda haka"]
+   ["προσεύχεσθαι" "suyar da"]
+   ["τοὺς" "[art.]"]
+   ["ἄνδρας" "maza"]
+   ["ἐν" "a"]
+   ["παντὶ" "kowane"]
+   ["τόπῳ," "wuri"]
+   ["ἐπαίροντας" "dukkan"]
+   ["ὁσίους" "tsarkaka"]
+   ["χεῖρας" "hannu"]
+   ["χωρὶς" "ba tare da"]
+   ["ὀργῆς" "fushi"]
+   ["καὶ" "da"]
+   ["διαλογισμοῦ·" "tunani"]],
+  9
+  [["ὡσαύτως" "Haka ma"]
+   ["καὶ" "kuma"]
+   ["γυναῖκας" "mata"]
+   ["ἐν" "a"]
+   ["καταστολῇ" "tufafi"]
+   ["κοσμίῳ" "masu tsari"]
+   ["μετὰ" "tare da"]
+   ["αἰδοῦς" "kunya"]
+   ["καὶ" "da"]
+   ["σωφροσύνης" "hankali"]
+   ["κοσμεῖν" "su ƙawata"]
+   ["ἑαυτάς," "kansu"]
+   ["μὴ" "kada"]
+   ["ἐν" "a"]
+   ["πλέγμασιν" "sudin gashi"]
+   ["καὶ" "da"]
+   ["χρυσῷ" "zinariya"]
+   ["ἢ" "ko"]
+   ["μαργαρίταις" "lu'ulu'u"]
+   ["ἢ" "ko"]
+   ["ἱματισμῷ" "tufafi"]
+   ["πολυτελεῖ," "mai tsada"]],
+  10
+  [["ἀλλ'" "amma"]
+   ["ὃ" "abin da"]
+   ["πρέπει" "ya dace"]
+   ["γυναιξὶν" "mata"]
+   ["ἐπαγγελλομέναις" "masu alkawari"]
+   ["θεοσέβειαν," "ibadar Allah"]
+   ["δι'" "ta hanyar"]
+   ["ἔργων" "aiki"]
+   ["ἀγαθῶν." "mai kyau"]],
+  11
+  [["Γυνὴ" "Mace"]
+   ["ἐν" "a"]
+   ["ἡσυχίᾳ" "shiru"]
+   ["μανθανέτω" "ta koyi"]
+   ["ἐν" "a"]
+   ["πάσῃ" "cikakken"]
+   ["ὑποταγῇ·" "biyayya"]],
+  12
+  [["διδάσκειν" "koyarwa"]
+   ["δὲ" "kuma"]
+   ["γυναικὶ" "mace"]
+   ["οὐκ" "ba"]
+   ["ἐπιτρέπω," "ina ba da izini"]
+   ["οὐδὲ" "ko"]
+   ["αὐθεντεῖν" "rinjaye wa"]
+   ["ἀνδρός," "mutum"]
+   ["ἀλλ'" "amma"]
+   ["εἶναι" "zama"]
+   ["ἐν" "a cikin"]
+   ["ἡσυχίᾳ." "shiru"]],
+  13
+  [["Ἀδὰμ" "Adamu"]
+   ["γὰρ" "gama"]
+   ["πρῶτος" "na farko"]
+   ["ἐπλάσθη," "an halicce shi"]
+   ["εἶτα" "sai"]
+   ["Εὔα·" "Hauwa"]],
+  14
+  [["καὶ" "kuma"]
+   ["Ἀδὰμ" "Adamu"]
+   ["οὐκ" "ba"]
+   ["ἠπατήθη," "an gayyace shi ba"]
+   ["ἡ" "[art.]"]
+   ["δὲ" "amma"]
+   ["γυνὴ" "mace"]
+   ["ἐξαπατηθεῖσα" "an lalata ta gaba ɗaya"]
+   ["ἐν" "a cikin"]
+   ["παραβάσει" "laifi"]
+   ["γέγονεν," "ta zama"]],
+  15
+  [["σωθήσεται" "za a cece ta"]
+   ["δὲ" "amma"]
+   ["διὰ" "ta hanyar"]
+   ["τῆς" "[art.]"]
+   ["τεκνογονίας," "haihuwar ɗa"]
+   ["ἐὰν" "idan"]
+   ["μείνωσιν" "suka kasance"]
+   ["ἐν" "a cikin"]
+   ["πίστει" "imani"]
+   ["καὶ" "da"]
+   ["ἀγάπῃ" "ƙauna"]
+   ["καὶ" "da"]
+   ["ἁγιασμῷ" "tsarki"]
+   ["μετὰ" "tare da"]
+   ["σωφροσύνης." "hankalin kwanciyar hankali"]]},
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[art.]",
+   :folded 7}]}
